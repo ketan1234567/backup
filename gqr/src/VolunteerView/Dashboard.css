@@ -1,0 +1,203 @@
+/* 🧊 GLASS CARD */
+.glass-card {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  border-radius: 16px;
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: 0.3s;
+}
+
+.glass-card:hover {
+  transform: translateY(-4px);
+}
+
+/* 🔥 BIG PANEL */
+.glass-big {
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(18px);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.3s;
+}
+
+/* 🎟️ CODE STYLE */
+.code-modern {
+  font-size: 64px;
+  letter-spacing: 8px;
+  font-weight: bold;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* 🔴 BUTTON */
+.primary-btn {
+  padding: 12px 28px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.primary-btn:hover {
+  transform: scale(1.05);
+}
+
+/* 🔄 MODERN TOGGLE (SEGMENTED) */
+.toggle-pill {
+  display: flex;
+  background: rgba(255,255,255,0.05);
+  border-radius: 999px;
+  padding: 4px;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+.toggle-btn {
+  padding: 8px 18px;
+  border-radius: 999px;
+  color: #aaa;
+  transition: 0.3s;
+}
+
+.toggle-btn.active {
+  background: linear-gradient(135deg, #ef4444, #dc2626);
+  color: white;
+}
+
+/* 📱 QR BOX */
+.qr-modern {
+  width: 220px;
+  height: 220px;
+  margin: auto;
+  border-radius: 16px;
+  border: 2px solid #ef4444;
+  position: relative;
+  overflow: hidden;
+}
+
+/* SCAN LINE */
+.scan-line {
+  height: 3px;
+  width: 100%;
+  background: #ef4444;
+  position: absolute;
+  animation: scan 2s infinite;
+}
+
+@keyframes scan {
+  0% { top: 0; }
+  100% { top: 100%; }
+}
+
+/* 🔥 ANIMATION */
+.scale-up {
+  transform: scale(1.03);
+}
+
+/* LIGHT BASE */
+.dash-layout {
+  height: 100vh;
+  background: linear-gradient(135deg, #fff5f5, #ffe4e6);
+}
+
+/* TITLE */
+.title {
+  font-size: 24px;
+  font-weight: bold;
+  color: #dc2626;
+}
+
+/* CARDS */
+.card-light {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+/* PANEL */
+.panel-light {
+  margin-top: 20px;
+  padding: 30px;
+  background: white;
+  border-radius: 20px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+/* SUCCESS EFFECT */
+.panel-light.success {
+  box-shadow: 0 0 40px rgba(34,197,94,0.6);
+}
+
+/* ERROR EFFECT */
+.panel-light.error {
+  box-shadow: 0 0 40px rgba(239,68,68,0.6);
+}
+
+/* CODE */
+.code {
+  font-size: 60px;
+  color: #dc2626;
+}
+
+/* BUTTON */
+.primary-btn {
+  margin-top: 15px;
+  padding: 12px 25px;
+  background: #dc2626;
+  color: white;
+  border-radius: 10px;
+}
+
+/* TOGGLE */
+.toggle-pill {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.toggle-pill button {
+  padding: 8px 18px;
+  border-radius: 20px;
+  background: #ffe4e6;
+}
+
+.toggle-pill .active {
+  background: #dc2626;
+  color: white;
+}
+
+/* 🔥 POPUP */
+.popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  backdrop-filter: blur(5px);
+}
+
+.popup-content {
+  padding: 40px;
+  border-radius: 20px;
+  background: white;
+  font-size: 24px;
+}
+
+/* SUCCESS POPUP */
+.popup.success {
+  background: rgba(34,197,94,0.2);
+}
+
+/* ERROR POPUP */
+.popup.error {
+  background: rgba(239,68,68,0.2);
+}
